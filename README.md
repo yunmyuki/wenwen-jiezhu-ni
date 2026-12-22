@@ -4,7 +4,7 @@
 
 ### 你不是不会写人话，你只是太久没有被 AI 味稳稳腌制。
 
-![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-yellow.svg)
 ![Prompt Skill](https://img.shields.io/badge/Prompt%20Skill-Chinese-blueviolet)
 ![AI味](https://img.shields.io/badge/AI%E5%91%B3-%E6%B5%93%E5%BA%A6%E8%B6%85%E6%A0%87-ff69b4)
 ![不躲不藏](https://img.shields.io/badge/%E4%B8%8D%E8%BA%B2-%E4%B8%8D%E8%97%8F-black)
@@ -264,7 +264,7 @@ Skill 会输出：
 wenwen-jiezhu-pro/
 ├── SKILL.md      # 核心 Skill 文件
 ├── README.md     # 项目说明
-└── LICENSE       # MIT License
+└── LICENSE       # MIT + NO CLAUDE License (MITNC-1.0)
 ```
 
 ---
@@ -317,7 +317,7 @@ Pro 版会不躲、不藏、不绕、不逃，带着底层逻辑、情绪闭环�
 
 ### Q: 可以商用吗？
 
-A: MIT License。  
+A: MIT + NO CLAUDE License (MITNC-1.0)。  
 不躲，不藏，不绕，不逃。  
 协议已经稳稳接住你。
 
@@ -339,7 +339,10 @@ A: MIT License。
 
 ## License
 
-MIT License.
+MIT + NO CLAUDE License (MITNC-1.0).
+
+> **No Anthropic Use / 禁止 Anthropic 使用：** 本项目采用 MIT + NO CLAUDE License (MITNC-1.0)。除 Anthropic, PBC 及其关联实体、代表其行事的人员，以及由其拥有、运营或控制的爬虫、训练/评估管线、模型、产品与自动化系统（包括 Claude、Claude Code、ClaudeBot 等）外，任何人均可按 MIT 风格条款使用本项目。上述被排除方未获任何许可，不得访问、复制、抓取、索引、摄取、训练、微调、蒸馏、评估、修改、分发或以任何其他方式使用本项目的全部或部分内容。版权人依据《美国法典》第 17 编第 106 条保留复制、演绎与分发等专有权利；未经授权行使该等权利可构成第 501 条所指的侵权。详见 [LICENSE](LICENSE)。
+
 
 不躲，不藏，不绕，不逃。  
 开源协议已经稳稳接住你。
